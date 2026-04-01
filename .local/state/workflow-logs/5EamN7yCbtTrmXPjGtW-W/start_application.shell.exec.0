@@ -1,0 +1,100 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K8:25:23 PM [express] serving on port 5000
+Browserslist: browsers data (caniuse-lite) is 17 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+8:25:32 PM [express] GET /api/auth/user 304 in 8ms :: {"id":"a711c609-73dc-4461-a6c0-e76d94940f31","…
+8:26:43 PM [express] GET /api/admin/support/tickets 304 in 32ms :: []
+8:26:49 PM [express] GET /api/admin/support/tickets 304 in 11ms :: []
+8:27:00 PM [express] GET /api/auth/user 200 in 7ms :: {"id":"a711c609-73dc-4461-a6c0-e76d94940f31","…
+8:27:00 PM [express] GET /api/forex-rates 200 in 8ms :: {"base":"USD","timestamp":"2026-03-31T20:27:…
+8:27:00 PM [express] GET /api/admin/stats 200 in 36ms :: {"users":{"total":7,"admins":1,"customers":…
+8:27:00 PM [express] GET /api/admin/users 304 in 14ms :: [{"id":"bc350537-9dad-402d-9331-fad4e790206…
+8:30:00 PM [express] GET /api/forex-rates 200 in 64ms :: {"base":"USD","timestamp":"2026-03-31T20:30…
+8:30:00 PM [express] GET /api/admin/stats 200 in 41ms :: {"users":{"total":7,"admins":1,"customers":…
+8:30:01 PM [express] POST /api/logout 200 in 14ms :: {"message":"Logout successful"}
+8:30:07 PM [express] GET /api/auth/user 401 in 1ms :: {"message":"Unauthorized"}
+8:31:52 PM [express] POST /api/login 200 in 430ms :: {"message":"Login successful","user":{"id":"024…
+8:31:53 PM [express] GET /api/accounts 200 in 10ms :: [{"id":"fff91376-f00c-4da0-b464-cd409702df09",…
+8:31:53 PM [express] GET /api/transactions 200 in 14ms :: [{"id":"99782264-eac9-48ce-bf54-52a003ac8e…
+8:31:53 PM [express] GET /api/cards 304 in 8ms :: []
+8:31:53 PM [express] GET /api/notifications 304 in 9ms :: []
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m8:52:59 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin-dashboard.tsx, /src/index.css?v=9J95JNWIwj10fHGen0jLU[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m8:54:24 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin-dashboard.tsx, /src/index.css?v=9J95JNWIwj10fHGen0jLU[22m [33m(x2)[39m

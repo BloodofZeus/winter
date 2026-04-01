@@ -1,0 +1,43 @@
+VERDICT: REJECTED
+The diff improves production hardening and WS fallback behavior, but it does not fully satisfy core task requirements, so it should not be approved yet.
+
+Critical findings:
+- **Missing required `db:migrate` script**: `package.json` still only has `db:push`; no `db:migrate` was added, despite this being an explicit production-readiness deliverable.
+- **CORS/allowed-origin hardening not implemented**: `server/index.ts` adds Helmet and env validation, but there is no implementation VERDICT: REJECTED
+of production CORS origin locking via `ALLOWED_ORIGIN` as required.
+- **Vercel coThe diff improves production hardening and WS fallback behavior, but it does not fully satisfy core task requirements, so it should not be approved yet.
+nfig is likely fragile**: `vercel.json` uses `builds.src: "
+dist/index.js"` (a build artifact) rather than a sCritical findings:
+ource entrypoint. This can fail or be brittle in Vercel- **Missing required `db:migrate` script**: `package.json` still only has `db:push`; no `db:migrate` was added, despite this being an explicit production-readiness deliverable.
+’s build pipeline depending on builder behavior. It also does not expl- **CORS/allowed-origin hardening not implemented**: `server/index.ts` adds Helmet and env validation, but there is no implementation of production CORS origin locking via `ALLOWED_ORIGIN` as required.
+icitly model `/api/*` vs static route handling as requested.
+
+What is good / likely correct:
+- Startup fail-fast for missing `DATABASE_URL` and `SESSION_SECRET` is implemented clearly.
+- Helmet middleware is added with CSP and key security headers.
+- WebSocket graceful degradation is implemented in both `enhanced-chat.tsx` and `transfer-center.tsx` with polling/HTTP fallback and user-visible status.
+- Session cookie `secure` flag is correctly tied to production.
+- `.env.example` was added and documents major variables.
+
+Security:
+- **Serious concern**: Required CORS production restriction was not implemented; if any permissive cross-origin behavior exists elsewhere, this remains an unresolved security control gap.
+
+Next actions:
+1. Add `db:migrate` script (`drizzle-kit migrate`) to `package.json` and ensure deployment docs call it pre-first deploy.
+2. Implement production CORS policy using `ALLOWED_ORIGIN` (strict allowlist in production, safe dev behavior).
+3. Adjust `vercel.json` to a robust source-based entrypoint/routing model and validate with an actual `vercel deploy` dry run/log check.- **Vercel config is likely fragile**: `vercel.json` uses `builds.src: "dist/index.js"` (a build artifact) rather than a source entrypoint. This can fail or be brittle in Vercel’s build pipeline depending on builder behavior. It also does not explicitly model `/api/*` vs static route handling as requested.
+
+What is good / likely correct:
+- Startup fail-fast for missing `DATABASE_URL` and `SESSION_SECRET` is implemented clearly.
+- Helmet middleware is added with CSP and key security headers.
+- WebSocket graceful degradation is implemented in both `enhanced-chat.tsx` and `transfer-center.tsx` with polling/HTTP fallback and user-visible status.
+- Session cookie `secure` flag is correctly tied to production.
+- `.env.example` was added and documents major variables.
+
+Security:
+- **Serious concern**: Required CORS production restriction was not implemented; if any permissive cross-origin behavior exists elsewhere, this remains an unresolved security control gap.
+
+Next actions:
+1. Add `db:migrate` script (`drizzle-kit migrate`) to `package.json` and ensure deployment docs call it pre-first deploy.
+2. Implement production CORS policy using `ALLOWED_ORIGIN` (strict allowlist in production, safe dev behavior).
+3. Adjust `vercel.json` to a robust source-based entrypoint/routing model and validate with an actual `vercel deploy` dry run/log check.

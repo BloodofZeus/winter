@@ -1,0 +1,41 @@
+VERDICT: APPROVED_WITH_COMMENTS
+The diff substantially implements the NorthBridge rebrand and the requested homepage/navbar/login redesign, with no blocking functional regressions.
+
+Critical findings / analysis:
+- Core task delivery is present: pubVERDICT: APPROVED_WITH_COMMENTS
+lic branding switched to NorthBridge, GBP/FSCS/FCA language added, navbar rebuilt into 3 tiers with desktop mega-menu + mThe diff substantially implements the NorthBridge rebrand and the requested homepage/navbar/login redesign, with no blocking functional regressions.
+obile collapse, landing page replaced with 4-slide auto-a
+dvancing hero (arrows + dots + fixed account card), product Critical findings / analysis:
+grid replaced by 3-plan pricing cards, testimonials updated with photo avatars, new “Our People” section added, Why section converted to full-bleed image + dark overlay, and login page redesigned into BOA-style 3-column layout while preserving auth hooks/mutation/routing.
+- Footer/legal/contact updates are broadly aligned (Manchester address, UK contact details, FCA/FSCS references, company registration, SWIFT/sort code).
+- CSS palette migration is implemented to crimson red/navy with new `--nb-*` variables and red accent propagation.
+
+Non-blocking gaps vs exact spec:
+1) Login white header center text is “Online Banking” rather than the specified “Log In”.
+2) Landing hero left content is overlaid on gradient but not a clearly distinct dark navy semi-transparent “card” container as specified.
+3) Navbar sub-nav labels differ slightly from requested wording (e.g., “Current accounts”, “Investing & ISAs”, “Mortgages”, “Vehicle finance” vs requested phrasing).
+4) `showLogin` prop is still accepted by `Navbar` but unused (not breaking, but indicates minor API drift).
+
+Security:
+- None observed (no new authz bypasses, secret exposure, injection sink additions, or unsafe backend changes in this diff).
+
+Next actions:
+1) Make the login header center label exactly “Log In” to match acceptance criteria.
+2) Wrap hero left content in an explicit semi-transparent navy card container for spec fidelity.
+3) Normalize sub-nav labels to the exact requested copy (Checking & savings / Investing & retirement / Home loans / Vehicle loans).- Core task delivery is present: public branding switched to NorthBridge, GBP/FSCS/FCA language added, navbar rebuilt into 3 tiers with desktop mega-menu + mobile collapse, landing page replaced with 4-slide auto-advancing hero (arrows + dots + fixed account card), product grid replaced by 3-plan pricing cards, testimonials updated with photo avatars, new “Our People” section added, Why section converted to full-bleed image + dark overlay, and login page redesigned into BOA-style 3-column layout while preserving auth hooks/mutation/routing.
+- Footer/legal/contact updates are broadly aligned (Manchester address, UK contact details, FCA/FSCS references, company registration, SWIFT/sort code).
+- CSS palette migration is implemented to crimson red/navy with new `--nb-*` variables and red accent propagation.
+
+Non-blocking gaps vs exact spec:
+1) Login white header center text is “Online Banking” rather than the specified “Log In”.
+2) Landing hero left content is overlaid on gradient but not a clearly distinct dark navy semi-transparent “card” container as specified.
+3) Navbar sub-nav labels differ slightly from requested wording (e.g., “Current accounts”, “Investing & ISAs”, “Mortgages”, “Vehicle finance” vs requested phrasing).
+4) `showLogin` prop is still accepted by `Navbar` but unused (not breaking, but indicates minor API drift).
+
+Security:
+- None observed (no new authz bypasses, secret exposure, injection sink additions, or unsafe backend changes in this diff).
+
+Next actions:
+1) Make the login header center label exactly “Log In” to match acceptance criteria.
+2) Wrap hero left content in an explicit semi-transparent navy card container for spec fidelity.
+3) Normalize sub-nav labels to the exact requested copy (Checking & savings / Investing & retirement / Home loans / Vehicle loans).

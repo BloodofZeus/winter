@@ -1,0 +1,17 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0KRe-optimizing dependencies because lockfile has changed
+9:09:47 PM [express] serving on port 5000
+Browserslist: browsers data (caniuse-lite) is 17 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+9:11:03 PM [express] GET /api/auth/user 200 in 8ms :: {"id":"02413df2-09ab-4168-98cc-97ad8b7adc67","…
+9:11:52 PM [express] POST /api/login 200 in 426ms :: {"message":"Login successful","user":{"id":"024…
+9:11:52 PM [express] GET /api/accounts 304 in 8ms :: [{"id":"fff91376-f00c-4da0-b464-cd409702df09","…
+9:11:52 PM [express] GET /api/transactions 304 in 13ms :: [{"id":"99782264-eac9-48ce-bf54-52a003ac8e…
+9:11:52 PM [express] GET /api/notifications 304 in 12ms :: []
+9:11:52 PM [express] GET /api/cards 304 in 32ms :: []
+9:12:11 PM [express] GET /api/bill-payments 200 in 33ms :: []
+9:12:23 PM [express] GET /api/transfers 200 in 33ms :: [{"id":"431d14a1-85f1-4bd5-892a-d7bef24895f4"…

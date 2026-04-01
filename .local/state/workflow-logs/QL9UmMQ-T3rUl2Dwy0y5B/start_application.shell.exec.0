@@ -1,0 +1,208 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K[express] serving on port 5000
+Browserslist: browsers data (caniuse-lite) is 17 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+9:52:52 PM [express] GET /api/auth/user 401 in 2ms :: {"message":"Unauthorized"}
+9:52:58 PM [express] GET /api/auth/user 401 in 0ms :: {"message":"Unauthorized"}
+9:53:02 PM [express] GET /api/auth/user 401 in 1ms :: {"message":"Unauthorized"}
+9:54:26 PM [express] POST /api/login 200 in 647ms :: {"message":"Login successful","user":{"id":"a71…
+9:54:27 PM [express] GET /api/admin/users 304 in 13ms :: [{"id":"bc350537-9dad-402d-9331-fad4e790206…
+9:54:27 PM [express] GET /api/admin/accounts 304 in 12ms :: [{"id":"74f7c72a-9462-4a2c-8a7e-9ea53224…
+9:54:27 PM [express] GET /api/admin/stats 200 in 35ms :: {"users":{"total":7,"admins":1,"customers":…
+9:54:32 PM [express] GET /api/ws-token 200 in 9ms :: {"token":"12a86a5e367572f7db866732eeebca6247a21…
+9:54:32 PM [express] GET /api/admin/response-templates 304 in 12ms :: []
+9:54:32 PM [express] GET /api/admin/transfers/pending 304 in 25ms :: [{"id":"431d14a1-85f1-4bd5-892a…
+9:54:40 PM [express] GET /api/admin/transfers/pending 304 in 10ms :: [{"id":"431d14a1-85f1-4bd5-892a…
+9:54:49 PM [express] GET /api/admin/transfers/pending 304 in 11ms :: [{"id":"431d14a1-85f1-4bd5-892a…
+9:54:57 PM [express] GET /api/admin/transfers/pending 304 in 10ms :: [{"id":"431d14a1-85f1-4bd5-892a…
+9:54:57 PM [express] GET /api/admin/stats 200 in 29ms :: {"users":{"total":7,"admins":1,"customers":…
+9:55:03 PM [express] GET /api/transfers/431d14a1-85f1-4bd5-892a-d7bef24895f4/chat 200 in 11ms :: []
+9:55:05 PM [express] GET /api/admin/transfers/pending 304 in 10ms :: [{"id":"431d14a1-85f1-4bd5-892a…
+9:55:14 PM [express] GET /api/admin/transfers/pending 304 in 10ms :: [{"id":"431d14a1-85f1-4bd5-892a…
+9:55:22 PM [express] GET /api/admin/transfers/pending 304 in 10ms :: [{"id":"431d14a1-85f1-4bd5-892a…
+9:55:28 PM [express] GET /api/admin/stats 200 in 137ms :: {"users":{"total":7,"admins":1,"customers"…
+9:55:38 PM [express] GET /api/ws-token 200 in 10ms :: {"token":"2b4799ac5b219ecc53c0ae1769ac62f8675b…
+9:55:39 PM [express] GET /api/transfers/431d14a1-85f1-4bd5-892a-d7bef24895f4/chat 200 in 11ms :: [{"…
+9:55:45 PM [express] GET /api/admin/transfers/pending 304 in 9ms :: [{"id":"431d14a1-85f1-4bd5-892a-…
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:55:50 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ui/navbar.tsx, /src/index.css?v=b49y7WeBZkEO_zE3o8kn3[22m
+9:55:54 PM [express] GET /api/admin/transfers/pending 304 in 9ms :: [{"id":"431d14a1-85f1-4bd5-892a-…
+9:55:58 PM [express] GET /api/admin/stats 200 in 32ms :: {"users":{"total":7,"admins":1,"customers":…
+9:56:15 PM [express] GET /api/admin/support/tickets 304 in 48ms :: []
+9:56:15 PM [express] GET /api/admin/customers 304 in 49ms :: [{"id":"bc350537-9dad-402d-9331-fad4e79…
+9:56:17 PM [express] GET /api/admin/users 304 in 11ms :: [{"id":"bc350537-9dad-402d-9331-fad4e790206…
+9:56:20 PM [express] GET /api/admin/email-configuration 304 in 11ms :: []
+9:56:21 PM [express] GET /api/admin/inheritance 304 in 9ms :: []
+Error fetching ownership transfer requests: error: invalid input value for enum audit_action: "ownership_transfer_requested"
+    at [90mfile:///home/runner/workspace/[39mnode_modules/[4m@neondatabase/serverless[24m/index.mjs:1345:74
+[90m    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)[39m
+    at async NeonPreparedQuery.execute [90m(/home/runner/workspace/[39mnode_modules/[4msrc[24m/neon-serverless/session.ts:102:18[90m)[39m
+    at async DatabaseStorage.getOwnershipTransferRequests [90m(/home/runner/workspace/[39mserver/storage.ts:1129:22[90m)[39m
+    at async <anonymous> [90m(/home/runner/workspace/[39mserver/routes.ts:2952:24[90m)[39m {
+  length: [33m160[39m,
+  severity: [32m'ERROR'[39m,
+  code: [32m'22P02'[39m,
+  detail: [90mundefined[39m,
+  hint: [90mundefined[39m,
+  position: [90mundefined[39m,
+  internalPosition: [90mundefined[39m,
+  internalQuery: [90mundefined[39m,
+  where: [32m"unnamed portal parameter $1 = '...'"[39m,
+  schema: [90mundefined[39m,
+  table: [90mundefined[39m,
+  column: [90mundefined[39m,
+  dataType: [90mundefined[39m,
+  constraint: [90mundefined[39m,
+  file: [32m'enum.c'[39m,
+  line: [32m'133'[39m,
+  routine: [32m'enum_in'[39m
+}
+Error fetching document verifications: error: invalid input value for enum audit_action: "document_verified"
+    at [90mfile:///home/runner/workspace/[39mnode_modules/[4m@neondatabase/serverless[24m/index.mjs:1345:74
+[90m    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)[39m
+    at async NeonPreparedQuery.execute [90m(/home/runner/workspace/[39mnode_modules/[4msrc[24m/neon-serverless/session.ts:102:18[90m)[39m
+    at async DatabaseStorage.getDocumentVerifications [90m(/home/runner/workspace/[39mserver/storage.ts:1192:27[90m)[39m
+    at async <anonymous> [90m(/home/runner/workspace/[39mserver/routes.ts:3000:29[90m)[39m {
+  length: [33m149[39m,
+  severity: [32m'ERROR'[39m,
+  code: [32m'22P02'[39m,
+  detail: [90mundefined[39m,
+  hint: [90mundefined[39m,
+  position: [90mundefined[39m,
+  internalPosition: [90mundefined[39m,
+  internalQuery: [90mundefined[39m,
+  where: [32m"unnamed portal parameter $1 = '...'"[39m,
+  schema: [90mundefined[39m,
+  table: [90mundefined[39m,
+  column: [90mundefined[39m,
+  dataType: [90mundefined[39m,
+  constraint: [90mundefined[39m,
+  file: [32m'enum.c'[39m,
+  line: [32m'133'[39m,
+  routine: [32m'enum_in'[39m
+}
+9:56:21 PM [express] GET /api/admin/inheritance/disputes 304 in 42ms :: []
+9:56:21 PM [express] GET /api/admin/ownership-transfers 500 in 42ms :: {"message":"Failed to fetch o…
+9:56:21 PM [express] GET /api/admin/document-verifications 500 in 44ms :: {"message":"Failed to fetc…
+9:56:29 PM [express] GET /api/admin/stats 200 in 29ms :: {"users":{"total":7,"admins":1,"customers":…
+9:56:36 PM [express] GET /api/admin/audit-logs 304 in 54ms :: [{"id":"74bdded3-7d7b-4254-a707-7d4ef0…
+9:56:45 PM [express] GET /api/admin/settings 200 in 11ms :: []
+9:56:59 PM [express] GET /api/admin/stats 200 in 30ms :: {"users":{"total":7,"admins":1,"customers":…
+9:57:27 PM [express] POST /api/logout 200 in 12ms :: {"message":"Logout successful"}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:57:35 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/landing.tsx, /src/index.css?v=b49y7WeBZkEO_zE3o8kn3[22m
+9:57:38 PM [express] GET /api/auth/user 401 in 0ms :: {"message":"Unauthorized"}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:58:27 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/login.tsx, /src/index.css?v=b49y7WeBZkEO_zE3o8kn3[22m

@@ -1,0 +1,31 @@
+VERDICT: REJECTED
+The diff delivers much of the visual rebrand, but it does not fully satisfy core functional requirements for the task and contains clear AI-generated slop patterns that should block approval.
+
+Critical findings:
+- **Navbar link beVERDICT: REJECTED
+havior is incomplete vs spec**: The 3-tier navbar is visually implemented, but most mega-The diff delivers much of the visual rebrand, but it does not fully satisfy core functional requirements for the task and contains clear AI-generated slop patterns that should block approval.
+menu and sub-nav links point to `/#products` or `#` placeholder
+s instead of routing to existing sub-pages as required. This Critical findings:
+is a core requirement of the redesign task (“Links go to existing sub-pages”).
+- **Hero CTA behavior/content deviates from requested structure**: The task specified a left overlay card with button hierarchy (“Start now” outline, “View details” filled). Implementation in `landing.tsx` reverses this style intent and uses a looser overlay treatment rather than a distinct card UI.
+- **Brand/compliance copy coverage is partial**: Major sections are rebranded, but required UK profile details are not comprehensively surfaced (e.g., branch-city listing requirement is not represented in the public-page copy).
+- **AI-slop indicators present (blocking per policy)**: Multiple files include heavy decorative ASCII/Unicode section comments that are inconsistent with typical repository style and unusually verbose for production components (`landing.tsx`, `login.tsx`, `navbar.tsx`). This matches the explicit slop criteria (“extra comments that a human wouldn’t add / inconsistent with surrounding code”), which must trigger rejection.
+
+Security:
+- None observed at a serious/blocking level. Auth flow and login mutation logic appear preserved; no obvious new injection/authz/secrets regression in this diff.
+
+Next actions:
+1. Replace placeholder/anchor navbar links with real routes to existing pages (`/personal`, `/business`, `/investing`, `/help`, `/products?...`) and ensure all quick-links are actionable.
+2. Align hero section exactly to requested interaction/content hierarchy (distinct left card, requested CTA style/order, fixed access panel behavior).
+3. Remove non-standard decorative comment blocks and normalize to repository conventions before resubmission.- **Navbar link behavior is incomplete vs spec**: The 3-tier navbar is visually implemented, but most mega-menu and sub-nav links point to `/#products` or `#` placeholders instead of routing to existing sub-pages as required. This is a core requirement of the redesign task (“Links go to existing sub-pages”).
+- **Hero CTA behavior/content deviates from requested structure**: The task specified a left overlay card with button hierarchy (“Start now” outline, “View details” filled). Implementation in `landing.tsx` reverses this style intent and uses a looser overlay treatment rather than a distinct card UI.
+- **Brand/compliance copy coverage is partial**: Major sections are rebranded, but required UK profile details are not comprehensively surfaced (e.g., branch-city listing requirement is not represented in the public-page copy).
+- **AI-slop indicators present (blocking per policy)**: Multiple files include heavy decorative ASCII/Unicode section comments that are inconsistent with typical repository style and unusually verbose for production components (`landing.tsx`, `login.tsx`, `navbar.tsx`). This matches the explicit slop criteria (“extra comments that a human wouldn’t add / inconsistent with surrounding code”), which must trigger rejection.
+
+Security:
+- None observed at a serious/blocking level. Auth flow and login mutation logic appear preserved; no obvious new injection/authz/secrets regression in this diff.
+
+Next actions:
+1. Replace placeholder/anchor navbar links with real routes to existing pages (`/personal`, `/business`, `/investing`, `/help`, `/products?...`) and ensure all quick-links are actionable.
+2. Align hero section exactly to requested interaction/content hierarchy (distinct left card, requested CTA style/order, fixed access panel behavior).
+3. Remove non-standard decorative comment blocks and normalize to repository conventions before resubmission.

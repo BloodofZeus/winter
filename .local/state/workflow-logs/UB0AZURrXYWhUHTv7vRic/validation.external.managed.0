@@ -1,0 +1,33 @@
+VERDICT: REJECTED
+The diff makes meaningful progress (env validation, helmet, WS fallback behavior, db:migrate, and Vercel scaffolding), but it does not yet meet production-readiness acceptance with high confidence due to a deployment-blocking configuration risk.
+
+Critical VERDICT: REJECTED
+findings:
+- **Vercel build/routing is likely misconfigured for deployment**: `vercel.json` usThe diff makes meaningful progress (env validation, helmet, WS fallback behavior, db:migrate, and Vercel scaffolding), but it does not yet meet production-readiness acceptance with high confidence due to a deployment-blocking configuration risk.
+es legacy `builds` with `src: "dist/index.js"` (a generated
+ artifact) plus `buildCommand`. In Vercel, `builds` eCritical findings:
+xpects source entries present at build planning time; pairing it with a generated `dist/index.js` is brittle and commonly fails deployment. This directly threatens the “vercel deploy succeeds” requirement.
+- **Requirement coverage gap**: the task explicitly mentions adding production domain support to the existing allowed-host/rate-limit context; no relevant change appears in `server/routes.ts` rate-limit logic or host allowlisting paths.
+- WebSocket graceful degradation changes in `enhanced-chat.tsx` and `transfer-center.tsx` are directionally correct and should prevent hard-fail UX in serverless WS-unfriendly environments.
+- Env hardening is present and correct for required vars (`DATABASE_URL`, `SESSION_SECRET`) with explicit fail-fast exit.
+- Security headers via Helmet are added; CORS is restricted to `ALLOWED_ORIGIN` in production.
+
+Security:
+- No serious new security violation observed in this diff.
+
+Next actions:
+1. **Fix Vercel config to a known-good pattern**: either (a) use `functions`/`rewrites` with server entry source file (not generated dist), or (b) keep Express serving static from `dist/public` but ensure builder targets actual source (e.g., `server/index.ts`) and artifacts are available in lambda bundle.
+2. **Implement/verify allowed-host production domain requirement** where host allowlisting currently exists (not just CORS), then document expected env (`ALLOWED_ORIGIN` and any host list var).
+3. Run an end-to-end deployment validation (`vercel deploy`) and confirm API + static asset delivery + fallback UX under WS failure before approval.- **Vercel build/routing is likely misconfigured for deployment**: `vercel.json` uses legacy `builds` with `src: "dist/index.js"` (a generated artifact) plus `buildCommand`. In Vercel, `builds` expects source entries present at build planning time; pairing it with a generated `dist/index.js` is brittle and commonly fails deployment. This directly threatens the “vercel deploy succeeds” requirement.
+- **Requirement coverage gap**: the task explicitly mentions adding production domain support to the existing allowed-host/rate-limit context; no relevant change appears in `server/routes.ts` rate-limit logic or host allowlisting paths.
+- WebSocket graceful degradation changes in `enhanced-chat.tsx` and `transfer-center.tsx` are directionally correct and should prevent hard-fail UX in serverless WS-unfriendly environments.
+- Env hardening is present and correct for required vars (`DATABASE_URL`, `SESSION_SECRET`) with explicit fail-fast exit.
+- Security headers via Helmet are added; CORS is restricted to `ALLOWED_ORIGIN` in production.
+
+Security:
+- No serious new security violation observed in this diff.
+
+Next actions:
+1. **Fix Vercel config to a known-good pattern**: either (a) use `functions`/`rewrites` with server entry source file (not generated dist), or (b) keep Express serving static from `dist/public` but ensure builder targets actual source (e.g., `server/index.ts`) and artifacts are available in lambda bundle.
+2. **Implement/verify allowed-host production domain requirement** where host allowlisting currently exists (not just CORS), then document expected env (`ALLOWED_ORIGIN` and any host list var).
+3. Run an end-to-end deployment validation (`vercel deploy`) and confirm API + static asset delivery + fallback UX under WS failure before approval.

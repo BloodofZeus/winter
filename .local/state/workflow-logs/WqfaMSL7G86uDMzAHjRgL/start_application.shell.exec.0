@@ -1,0 +1,1209 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K8:54:34 PM [express] serving on port 5000
+Browserslist: browsers data (caniuse-lite) is 17 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+8:54:39 PM [express] GET /api/auth/user 401 in 3ms :: {"message":"Unauthorized"}
+8:54:47 PM [express] GET /api/auth/user 401 in 1ms :: {"message":"Unauthorized"}
+8:54:47 PM [express] GET /api/admin/stats 401 in 1ms :: {"message":"Unauthorized"}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m8:55:05 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin-dashboard.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m8:55:09 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin-dashboard.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m [33m(x2)[39m
+8:55:52 PM [express] GET /api/auth/user 200 in 6ms :: {"id":"02413df2-09ab-4168-98cc-97ad8b7adc67","…
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m8:56:41 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin-dashboard.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m [33m(x3)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m8:56:45 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin-dashboard.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m [33m(x4)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m8:56:48 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin-dashboard.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m [33m(x5)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m8:56:51 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin-dashboard.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m [33m(x6)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m8:57:05 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/ui/admin-navbar.tsx[22m
+8:57:35 PM [express] GET /api/auth/user 200 in 8ms :: {"id":"02413df2-09ab-4168-98cc-97ad8b7adc67","…
+8:57:37 PM [express] GET /api/accounts 304 in 11ms :: [{"id":"fff91376-f00c-4da0-b464-cd409702df09",…
+8:57:37 PM [express] GET /api/transactions 304 in 13ms :: [{"id":"99782264-eac9-48ce-bf54-52a003ac8e…
+8:57:37 PM [express] GET /api/cards 304 in 9ms :: []
+8:57:37 PM [express] GET /api/notifications 304 in 11ms :: []
+8:59:20 PM [express] POST /api/logout 200 in 12ms :: {"message":"Logout successful"}
+8:59:30 PM [express] GET /api/auth/user 401 in 1ms :: {"message":"Unauthorized"}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m8:59:47 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/customer-dashboard.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m
+8:59:47 PM [express] POST /api/login 200 in 407ms :: {"message":"Login successful","user":{"id":"a71…
+8:59:48 PM [express] GET /api/admin/accounts 304 in 11ms :: [{"id":"74f7c72a-9462-4a2c-8a7e-9ea53224…
+8:59:48 PM [express] GET /api/admin/users 304 in 21ms :: [{"id":"bc350537-9dad-402d-9331-fad4e790206…
+8:59:48 PM [express] GET /api/admin/stats 200 in 102ms :: {"users":{"total":7,"admins":1,"customers"…
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m8:59:49 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/customer-dashboard.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m [33m(x2)[39m
+ReferenceError: require is not defined
+    at <anonymous> (/home/runner/workspace/server/routes.ts:138:29)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at isAuthenticated (/home/runner/workspace/server/auth.ts:149:12)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/home/runner/workspace/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at /home/runner/workspace/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/home/runner/workspace/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/runner/workspace/node_modules/express/lib/router/index.js:280:10)
+    at strategy.pass (/home/runner/workspace/node_modules/passport/lib/middleware/authenticate.js:355:9)
+    at /home/runner/workspace/node_modules/passport/lib/strategies/session.js:120:12
+    at pass (/home/runner/workspace/node_modules/passport/lib/authenticator.js:352:31)
+    at deserialized (/home/runner/workspace/node_modules/passport/lib/authenticator.js:364:7)
+    at <anonymous> (/home/runner/workspace/server/auth.ts:90:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+8:59:54 PM [express] GET /api/admin/transfers/pending 304 in 12ms :: [{"id":"431d14a1-85f1-4bd5-892a…
+8:59:54 PM [express] GET /api/admin/response-templates 304 in 14ms :: []
+ReferenceError: require is not defined
+    at <anonymous> (/home/runner/workspace/server/routes.ts:138:29)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at isAuthenticated (/home/runner/workspace/server/auth.ts:149:12)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/home/runner/workspace/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at /home/runner/workspace/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/home/runner/workspace/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/runner/workspace/node_modules/express/lib/router/index.js:280:10)
+    at strategy.pass (/home/runner/workspace/node_modules/passport/lib/middleware/authenticate.js:355:9)
+    at /home/runner/workspace/node_modules/passport/lib/strategies/session.js:120:12
+    at pass (/home/runner/workspace/node_modules/passport/lib/authenticator.js:352:31)
+    at deserialized (/home/runner/workspace/node_modules/passport/lib/authenticator.js:364:7)
+    at <anonymous> (/home/runner/workspace/server/auth.ts:90:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+ReferenceError: require is not defined
+    at <anonymous> (/home/runner/workspace/server/routes.ts:138:29)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at isAuthenticated (/home/runner/workspace/server/auth.ts:149:12)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/home/runner/workspace/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at /home/runner/workspace/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/home/runner/workspace/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/runner/workspace/node_modules/express/lib/router/index.js:280:10)
+    at strategy.pass (/home/runner/workspace/node_modules/passport/lib/middleware/authenticate.js:355:9)
+    at /home/runner/workspace/node_modules/passport/lib/strategies/session.js:120:12
+    at pass (/home/runner/workspace/node_modules/passport/lib/authenticator.js:352:31)
+    at deserialized (/home/runner/workspace/node_modules/passport/lib/authenticator.js:364:7)
+    at <anonymous> (/home/runner/workspace/server/auth.ts:90:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+ReferenceError: require is not defined
+    at <anonymous> (/home/runner/workspace/server/routes.ts:138:29)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at isAuthenticated (/home/runner/workspace/server/auth.ts:149:12)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/home/runner/workspace/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at /home/runner/workspace/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/home/runner/workspace/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/runner/workspace/node_modules/express/lib/router/index.js:280:10)
+    at strategy.pass (/home/runner/workspace/node_modules/passport/lib/middleware/authenticate.js:355:9)
+    at /home/runner/workspace/node_modules/passport/lib/strategies/session.js:120:12
+    at pass (/home/runner/workspace/node_modules/passport/lib/authenticator.js:352:31)
+    at deserialized (/home/runner/workspace/node_modules/passport/lib/authenticator.js:364:7)
+    at <anonymous> (/home/runner/workspace/server/auth.ts:90:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+ReferenceError: require is not defined
+    at <anonymous> (/home/runner/workspace/server/routes.ts:138:29)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at isAuthenticated (/home/runner/workspace/server/auth.ts:149:12)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/home/runner/workspace/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at /home/runner/workspace/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/home/runner/workspace/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/runner/workspace/node_modules/express/lib/router/index.js:280:10)
+    at strategy.pass (/home/runner/workspace/node_modules/passport/lib/middleware/authenticate.js:355:9)
+    at /home/runner/workspace/node_modules/passport/lib/strategies/session.js:120:12
+    at pass (/home/runner/workspace/node_modules/passport/lib/authenticator.js:352:31)
+    at deserialized (/home/runner/workspace/node_modules/passport/lib/authenticator.js:364:7)
+    at <anonymous> (/home/runner/workspace/server/auth.ts:90:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+ReferenceError: require is not defined
+    at <anonymous> (/home/runner/workspace/server/routes.ts:138:29)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at isAuthenticated (/home/runner/workspace/server/auth.ts:149:12)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/home/runner/workspace/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at /home/runner/workspace/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/home/runner/workspace/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/runner/workspace/node_modules/express/lib/router/index.js:280:10)
+    at strategy.pass (/home/runner/workspace/node_modules/passport/lib/middleware/authenticate.js:355:9)
+    at /home/runner/workspace/node_modules/passport/lib/strategies/session.js:120:12
+    at pass (/home/runner/workspace/node_modules/passport/lib/authenticator.js:352:31)
+    at deserialized (/home/runner/workspace/node_modules/passport/lib/authenticator.js:364:7)
+    at <anonymous> (/home/runner/workspace/server/auth.ts:90:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+ReferenceError: require is not defined
+    at <anonymous> (/home/runner/workspace/server/routes.ts:138:29)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at isAuthenticated (/home/runner/workspace/server/auth.ts:149:12)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/home/runner/workspace/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at /home/runner/workspace/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/home/runner/workspace/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/runner/workspace/node_modules/express/lib/router/index.js:280:10)
+    at strategy.pass (/home/runner/workspace/node_modules/passport/lib/middleware/authenticate.js:355:9)
+    at /home/runner/workspace/node_modules/passport/lib/strategies/session.js:120:12
+    at pass (/home/runner/workspace/node_modules/passport/lib/authenticator.js:352:31)
+    at deserialized (/home/runner/workspace/node_modules/passport/lib/authenticator.js:364:7)
+    at <anonymous> (/home/runner/workspace/server/auth.ts:90:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+ReferenceError: require is not defined
+    at <anonymous> (/home/runner/workspace/server/routes.ts:138:29)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at isAuthenticated (/home/runner/workspace/server/auth.ts:149:12)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/home/runner/workspace/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at /home/runner/workspace/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/home/runner/workspace/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/runner/workspace/node_modules/express/lib/router/index.js:280:10)
+    at strategy.pass (/home/runner/workspace/node_modules/passport/lib/middleware/authenticate.js:355:9)
+    at /home/runner/workspace/node_modules/passport/lib/strategies/session.js:120:12
+    at pass (/home/runner/workspace/node_modules/passport/lib/authenticator.js:352:31)
+    at deserialized (/home/runner/workspace/node_modules/passport/lib/authenticator.js:364:7)
+    at <anonymous> (/home/runner/workspace/server/auth.ts:90:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m8:59:56 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/customer-dashboard.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m [33m(x3)[39m
+8:59:57 PM [express] GET /api/admin/support/tickets 304 in 12ms :: []
+8:59:57 PM [express] GET /api/admin/customers 304 in 10ms :: [{"id":"bc350537-9dad-402d-9331-fad4e79…
+9:00:00 PM [express] GET /api/admin/users 304 in 11ms :: [{"id":"bc350537-9dad-402d-9331-fad4e790206…
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:00:01 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m
+9:00:09 PM [express] GET /api/admin/email-configuration 200 in 11ms :: []
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:00:10 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:00:17 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/customer/customer-overview.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m
+9:00:17 PM [express] GET /api/admin/inheritance 200 in 8ms :: []
+Error fetching ownership transfer requests: error: invalid input value for enum audit_action: "ownership_transfer_requested"
+    at [90mfile:///home/runner/workspace/[39mnode_modules/[4m@neondatabase/serverless[24m/index.mjs:1345:74
+[90m    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)[39m
+    at async NeonPreparedQuery.execute [90m(/home/runner/workspace/[39mnode_modules/[4msrc[24m/neon-serverless/session.ts:102:18[90m)[39m
+    at async DatabaseStorage.getOwnershipTransferRequests [90m(/home/runner/workspace/[39mserver/storage.ts:1129:22[90m)[39m
+    at async <anonymous> [90m(/home/runner/workspace/[39mserver/routes.ts:2952:24[90m)[39m {
+  length: [33m160[39m,
+  severity: [32m'ERROR'[39m,
+  code: [32m'22P02'[39m,
+  detail: [90mundefined[39m,
+  hint: [90mundefined[39m,
+  position: [90mundefined[39m,
+  internalPosition: [90mundefined[39m,
+  internalQuery: [90mundefined[39m,
+  where: [32m"unnamed portal parameter $1 = '...'"[39m,
+  schema: [90mundefined[39m,
+  table: [90mundefined[39m,
+  column: [90mundefined[39m,
+  dataType: [90mundefined[39m,
+  constraint: [90mundefined[39m,
+  file: [32m'enum.c'[39m,
+  line: [32m'133'[39m,
+  routine: [32m'enum_in'[39m
+}
+9:00:17 PM [express] GET /api/admin/ownership-transfers 500 in 17ms :: {"message":"Failed to fetch o…
+Error fetching document verifications: error: invalid input value for enum audit_action: "document_verified"
+    at [90mfile:///home/runner/workspace/[39mnode_modules/[4m@neondatabase/serverless[24m/index.mjs:1345:74
+[90m    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)[39m
+    at async NeonPreparedQuery.execute [90m(/home/runner/workspace/[39mnode_modules/[4msrc[24m/neon-serverless/session.ts:102:18[90m)[39m
+    at async DatabaseStorage.getDocumentVerifications [90m(/home/runner/workspace/[39mserver/storage.ts:1192:27[90m)[39m
+    at async <anonymous> [90m(/home/runner/workspace/[39mserver/routes.ts:3000:29[90m)[39m {
+  length: [33m149[39m,
+  severity: [32m'ERROR'[39m,
+  code: [32m'22P02'[39m,
+  detail: [90mundefined[39m,
+  hint: [90mundefined[39m,
+  position: [90mundefined[39m,
+  internalPosition: [90mundefined[39m,
+  internalQuery: [90mundefined[39m,
+  where: [32m"unnamed portal parameter $1 = '...'"[39m,
+  schema: [90mundefined[39m,
+  table: [90mundefined[39m,
+  column: [90mundefined[39m,
+  dataType: [90mundefined[39m,
+  constraint: [90mundefined[39m,
+  file: [32m'enum.c'[39m,
+  line: [32m'133'[39m,
+  routine: [32m'enum_in'[39m
+}
+9:00:17 PM [express] GET /api/admin/inheritance/disputes 200 in 32ms :: []
+9:00:17 PM [express] GET /api/admin/document-verifications 500 in 31ms :: {"message":"Failed to fetc…
+9:00:18 PM [express] GET /api/admin/stats 200 in 29ms :: {"users":{"total":7,"admins":1,"customers":…
+9:00:21 PM [express] GET /api/admin/audit-logs 200 in 8ms :: [{"id":"74bdded3-7d7b-4254-a707-7d4ef0e…
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:00:24 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/customer/customer-overview.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:00:29 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/customer/customer-overview.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m [33m(x3)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:00:35 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/customer/customer-overview.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m [33m(x4)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:00:47 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/customer/customer-overview.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m [33m(x5)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:00:53 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/customer/bill-payments.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:01:04 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/customer/customer-support.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:01:14 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/customer/customer-support.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m [33m(x2)[39m
+9:01:52 PM [express] GET /api/auth/user 200 in 6ms :: {"id":"a711c609-73dc-4461-a6c0-e76d94940f31","…
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:07:53 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/customer/enhanced-chat.tsx[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:08:00 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/customer/enhanced-chat.tsx[22m [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:08:28 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/customer/transfer-center.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:08:43 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/customer/transfer-center.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:08:57 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/customer/transfer-center.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m [33m(x3)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:09:10 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/customer/transfer-center.tsx, /src/index.css?v=36nOfPvS9QbWoIfa8A6ok[22m [33m(x4)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:09:23 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/customer/enhanced-chat.tsx[22m
+9:09:33 PM [express] POST /api/login 200 in 528ms :: {"message":"Login successful","user":{"id":"024…
+9:09:33 PM [express] GET /api/accounts 200 in 10ms :: [{"id":"fff91376-f00c-4da0-b464-cd409702df09",…
+9:09:33 PM [express] GET /api/transactions 200 in 13ms :: [{"id":"99782264-eac9-48ce-bf54-52a003ac8e…
+9:09:34 PM [express] GET /api/notifications 304 in 13ms :: []
+9:09:34 PM [express] GET /api/cards 304 in 19ms :: []
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:09:41 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/customer/enhanced-chat.tsx[22m [33m(x2)[39m

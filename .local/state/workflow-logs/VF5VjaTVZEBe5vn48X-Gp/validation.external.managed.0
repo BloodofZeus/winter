@@ -1,0 +1,41 @@
+VERDICT: REJECTED
+The diff makes meaningful progress, but it does not fully satisfy core production-readiness requirements for Vercel deployment.
+
+Critical findings:
+- **Fail-fast env validation is incomplete in the actual Vercel runtime path.** `sVERDICT: REJECTED
+erver/index.ts` correctly exits when `DATABASE_URL`/`SESSION_SECRET` are missing, but The diff makes meaningful progress, but it does not fully satisfy core production-readiness requirements for Vercel deployment.
+Vercel uses `api/index.ts`, where missing envs are only
+ logged and execution continues. That violates the requirement tCritical findings:
+o fail fast on startup for critical vars.
+- **Vercel serving strategy is likely misaligned with static asset delivery.** `vercel.json` rewrites all routes (including frontend) to `api/index.ts`, while `serveStatic()` expects a local `public` dir relative to `server/vite.ts` runtime path. In serverless packaging, this is brittle and likely to fail or bypass Vercel static serving. This is a functional deployment risk against the “deploy succeeds / serves frontend” objective.
+- **Task requirement for production allowed-host/domain handling is not clearly implemented.** CORS origin locking was added, but no explicit production host allowlist update is visible for the stated allowed-host concern.
+
+What is good and likely correct:
+- Helmet middleware added with CSP/security headers.
+- CORS behavior is restricted in production via `ALLOWED_ORIGIN`.
+- WebSocket degradation improvements in customer chat/transfer hold overlay are directionally correct (polling/status fallback, UI state updates).
+- `.env.example` and `db:migrate` script were added.
+
+Security:
+- No new serious security violation observed in changed code. (Helmet + stricter cookie secure flag are net improvements.)
+
+Next actions:
+1. **Enforce hard failure in `api/index.ts`** for missing `DATABASE_URL`/`SESSION_SECRET` (throw during module init so cold start fails immediately).
+2. **Fix Vercel routing/static strategy**: either let Vercel serve `dist/public` directly and rewrite only API paths, or ensure serverless function can reliably access bundled static assets without relying on `server/public` path assumptions.
+3. **Explicitly address production host allowlist requirement** (document and implement where host validation is enforced, not only CORS origin).- **Fail-fast env validation is incomplete in the actual Vercel runtime path.** `server/index.ts` correctly exits when `DATABASE_URL`/`SESSION_SECRET` are missing, but Vercel uses `api/index.ts`, where missing envs are only logged and execution continues. That violates the requirement to fail fast on startup for critical vars.
+- **Vercel serving strategy is likely misaligned with static asset delivery.** `vercel.json` rewrites all routes (including frontend) to `api/index.ts`, while `serveStatic()` expects a local `public` dir relative to `server/vite.ts` runtime path. In serverless packaging, this is brittle and likely to fail or bypass Vercel static serving. This is a functional deployment risk against the “deploy succeeds / serves frontend” objective.
+- **Task requirement for production allowed-host/domain handling is not clearly implemented.** CORS origin locking was added, but no explicit production host allowlist update is visible for the stated allowed-host concern.
+
+What is good and likely correct:
+- Helmet middleware added with CSP/security headers.
+- CORS behavior is restricted in production via `ALLOWED_ORIGIN`.
+- WebSocket degradation improvements in customer chat/transfer hold overlay are directionally correct (polling/status fallback, UI state updates).
+- `.env.example` and `db:migrate` script were added.
+
+Security:
+- No new serious security violation observed in changed code. (Helmet + stricter cookie secure flag are net improvements.)
+
+Next actions:
+1. **Enforce hard failure in `api/index.ts`** for missing `DATABASE_URL`/`SESSION_SECRET` (throw during module init so cold start fails immediately).
+2. **Fix Vercel routing/static strategy**: either let Vercel serve `dist/public` directly and rewrite only API paths, or ensure serverless function can reliably access bundled static assets without relying on `server/public` path assumptions.
+3. **Explicitly address production host allowlist requirement** (document and implement where host validation is enforced, not only CORS origin).

@@ -1,0 +1,33 @@
+Task #6: NorthBridge Capital Bank Rebrand, Homepage & Login Redesign
+
+Rebrands the public-facing site from "Finora Bank" to "NorthBridge Capital Bank Ltd."
+with US Bank / BOA-style visual redesign across the landing page, navbar, and login page.
+
+Files changed:
+- client/src/index.css: Teal (#00C896) → crimson red (#C5003E) across all CSS custom
+  properties. Added --nb-* brand variables. Retained --finora-* as backward-compat aliases
+  so existing authenticated dashboard components remain unaffected.
+- client/src/components/ui/navbar.tsx: Full 3-tier US Bank-style navbar — utility bar (gray,
+  thin, links to real routes /services /help /find-branch, red Log In button); primary white
+  nav with shield logo + 5 mega-menu category tabs with hover dropdowns linking to real routes
+  (/personal, /business, /commercial, /investing, /private-client, /products?category=...);
+  navy blue sub-nav with exact requested labels (Checking & savings / Credit cards /
+  Investing & retirement / Personal loans / Home loans / Vehicle loans). Mobile hamburger
+  collapses all tiers into single expandable sheet.
+- client/src/pages/login.tsx: BOA-style 3-column layout — FSCS top bar, white header with
+  "Log In" center label (spec-exact), full-width crimson banner, 3 columns (Sign In form |
+  App promo | Help links with real /help /services routes), secure gray footer. All existing
+  auth hooks/mutation/zodResolver/routing preserved.
+- client/src/pages/landing.tsx: 4-slide auto-carousel hero with distinct semi-transparent
+  dark navy card (bg-[#0A2D5E]/80 + backdrop-blur) containing category badge + headline +
+  outline "Start now" + filled "View details" CTAs in correct spec order; fixed white "Access
+  your account" card; arrows + dots; 4s interval. UK stats bar. 3-plan pricing cards (Standard
+  £0/Plus £9.99 "Most Popular"/Premium £24.99). Our People strip with 4 headshot cards.
+  Why NorthBridge full-bleed photo + dark overlay. Testimonials with Unsplash avatars.
+  Footer with all real route links, Manchester address, SWIFT/Sort Code, FCA/FSCS reg.
+- client/src/pages/home.tsx, personal.tsx, business.tsx: Teal → red colors, UK copy.
+- client/src/components/ui/hero-section.tsx, hero-slider.tsx: Finora refs removed, red CTAs.
+- client/src/components/ui/services-section.tsx: Red icon backgrounds, ISA/UK copy.
+- replit.md: Updated with Task #6 architectural documentation.
+
+Deferred (out of scope per spec): authenticated pages (dashboard, admin, customer-navbar, etc.)

@@ -1,0 +1,22 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K8:19:55 PM [express] serving on port 5000
+Browserslist: browsers data (caniuse-lite) is 17 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+8:19:59 PM [express] GET /api/admin/support/tickets 304 in 123ms :: []
+8:20:04 PM [express] GET /api/admin/support/tickets 304 in 8ms :: []
+8:20:08 PM [express] GET /api/auth/user 304 in 47ms :: {"id":"a711c609-73dc-4461-a6c0-e76d94940f31",…
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m8:22:47 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/admin/admin-settings.tsx, /src/index.css?v=AhB7dH1KTmjyefe7L5lZH[22m
